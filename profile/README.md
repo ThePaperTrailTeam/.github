@@ -24,9 +24,14 @@
 - **⚽ [Star Soccer Rebooted](https://github.com/ThePaperTrailTeam/StarSoccerRebooted)** · Fan remake of New Star Soccer for iOS, Android, macOS, Windows, and Linux, using your own copy's assets · `C` `SDL3` `v1.0.3`
 - **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `v1.0`
 
+## 📖 Writing
+
+- **📚 [Soultale](https://readsoultale.com)** · Serialized fantasy saga in sixteen acts across 362 chapters, the world of Soulbound
+- **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `Edition 2`
+
 ## ⏸️ On Hold
 
-- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `v0.5`
+- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game set in the world of [Soultale](https://readsoultale.com), built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `v0.5`
 
 ## 🤝 The Team
 
