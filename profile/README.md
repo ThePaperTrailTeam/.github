@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header&text=Paper%20Trail%20Development&fontSize=42&fontColor=25C3F5&fontAlignY=38)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=24&pause=1000&color=25C3F5&center=true&vCenter=true&width=650&lines=Indie+Games,+No+Single+Engine;Demakes+for+a+2011+iPhone;Roguelikes,+Boss+Rushes,+and+Remakes;Sagas+and+Tabletop+Worlds)](https://git.io/typing-svg)
 
