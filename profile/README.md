@@ -26,7 +26,7 @@
 
 ## ⏸️ On Hold
 
-- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua`
+- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `v0.5`
 
 ## 🤝 The Team
 
