@@ -1,12 +1,12 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header&text=Paper%20Trail%20Development&fontSize=42&fontColor=25C3F5&fontAlignY=38)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=24&pause=1000&color=25C3F5&center=true&vCenter=true&width=650&lines=Indie+Games,+No+Single+Engine;New+Games+for+a+2011+iPhone;Boss+Fights,+Physics,+and+Systems;Small+Team,+Big+Scope)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=24&pause=1000&color=25C3F5&center=true&vCenter=true&width=650&lines=Indie+Games,+No+Single+Engine;Demakes+for+a+2011+iPhone;Roguelikes,+Boss+Rushes,+and+Remakes;Sagas+and+Tabletop+Worlds)](https://git.io/typing-svg)
 
 ### *"We leave a trail. Every prototype teaches us something for the next one."*
 
-**Paper Trail Development** is an indie game team that works across many engines: Unity, Godot, custom C engines, and whatever a project calls for. We favor tight scope, tactile combat, and systems that are fun to break.
+**Paper Trail Development** is an indie game team that works across many engines: Unity, Godot, custom C engines, and whatever a project calls for. We make demakes for a 2011 iPhone, a Minecraft Beta client, a roguelike, a boss rush, and remakes of the games we grew up with. We also write the Soultale saga and the Dice & Destiny tabletop RPG.
 
 </div>
 
