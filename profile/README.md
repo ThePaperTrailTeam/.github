@@ -27,6 +27,9 @@
 ## 📖 Writing
 
 - **📚 [Soultale](https://readsoultale.com)** · Serialized fantasy saga in sixteen acts across 362 chapters, the world of Soulbound
+
+## 🎲 Tabletop
+
 - **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `Edition 2`
 
 ## ⏸️ On Hold
