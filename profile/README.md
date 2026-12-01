@@ -26,7 +26,7 @@
 
 ## 📖 Writing
 
-- **📚 [Soultale](https://readsoultale.com)** · Serialized fantasy saga in sixteen acts across 362 chapters, the world of Soulbound
+- **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga, the world of Soulbound
 
 ## 🎲 Tabletop
 
