@@ -12,7 +12,7 @@
 
 ## 🚧 Building Right Now
 
-*More prototypes are on the way. This section grows as they leave the paper stage.*
+- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
 
 ## 🎮 Games
 
