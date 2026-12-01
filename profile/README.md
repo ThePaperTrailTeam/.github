@@ -48,15 +48,15 @@ Small crew, multi-engine mindset. Reach out if you want to collaborate or playte
 
 **Engines & Graphics**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, OpenGL ES, SDL" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, Fabric, OpenGL ES, SDL" />
 
 **Languages**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/languages.svg" alt="C#, C, C++, Objective-C, Rust, Lua" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/languages.svg" alt="C#, C, C++, Objective-C, Java, Rust, Lua" />
 
 **Tools & Pipeline**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/tools.svg" alt="Blender, Git, Trello, Xcode, Theos" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/tools.svg" alt="Blender, Git, Gradle, Trello, Xcode, Theos" />
 
 </div>
 
