@@ -13,7 +13,7 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
-- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1`
+- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.2.2`
 
 ## 🎮 Games
 
