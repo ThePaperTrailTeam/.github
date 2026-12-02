@@ -13,7 +13,6 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
-- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.2.2`
 
 ## 🎮 Games
 
@@ -24,6 +23,11 @@
 - **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `v1.1`
 - **⚽ [Star Soccer Rebooted](https://github.com/ThePaperTrailTeam/StarSoccerRebooted)** · Fan remake of New Star Soccer for iOS, Android, macOS, Windows, and Linux, using your own copy's assets · `C` `SDL3` `v1.0.3`
 - **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `v1.0`
+
+## ⛏️ Modpacks
+
+- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.2.2`
+- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `v1`
 
 ## 📖 Writing
 
