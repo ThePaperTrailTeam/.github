@@ -45,7 +45,7 @@
 ## 🤝 The Team
 
 - **🧑‍💻 [Stiven Gjekaj](https://github.com/Stiven-Gjekaj)** · Developer
-- **🎨 [Shazzie](https://github.com/bluthbones)** · Designer
+- **🎨 [Shazzie "Bluthbones"](https://github.com/bluthbones)** · Designer
 
 Small crew, multi-engine mindset. Reach out if you want to collaborate or playtest.
 
