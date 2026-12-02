@@ -44,8 +44,8 @@
 
 ## 🤝 The Team
 
-- **🧑‍💻 [Stiven Gjekaj](https://github.com/Stiven-Gjekaj)** · Lead Developer
-- **🎨 [Shazzie "Bluthbones"](https://github.com/bluthbones)** · Branding & Creative
+- **🧑‍💻 [Stiven Gjekaj](https://github.com/Stiven-Gjekaj)** · Developer & Founder
+- **🎨 [Shazzie "Bluthbones"](https://github.com/bluthbones)** · Creative & Brand Lead
 
 Small crew, multi-engine mindset. Reach out if you want to collaborate or playtest.
 
