@@ -27,7 +27,7 @@
 ## ⛏️ Modpacks
 
 - **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.3.2`
-- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.3`
+- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.4`
 - **☁️ [TC's Skyfall](https://github.com/ThePaperTrailTeam/TismCraftSkyfall)** · Oneblock Fabric modpack for Minecraft 1.21.1 with one shared block, layers of floating islands above and below it, and keys that grow the block into new eras, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.2`
 
 ## 📖 Writing
