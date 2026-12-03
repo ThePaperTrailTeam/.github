@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions
+    url: https://github.com/orgs/ThePaperTrailTeam/discussions/categories/q-a
+    about: Ask a question in the discussions of Paper Trail Development.
+  - name: Ideas
+    url: https://github.com/orgs/ThePaperTrailTeam/discussions/categories/ideas
+    about: Share an idea before you open a feature request.
