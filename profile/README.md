@@ -13,6 +13,7 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
+- **🎈 [EditPlayerData](https://github.com/ThePaperTrailTeam/EditPlayerData)** · Fork of the BTD6 mod by MaliciousFiles that edits your player data, kept working on new game updates and with more settings · `C#` `MelonLoader` `v1.7.1`
 
 ## 🎮 Games
 
