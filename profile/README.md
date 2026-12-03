@@ -55,7 +55,7 @@ Small crew, multi-engine mindset. Reach out if you want to collaborate or playte
 
 **Engines & Graphics**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, Fabric, MelonLoader, OpenGL ES, SDL" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/engines.svg" alt="Unity, Godot, Fabric, OpenGL ES, SDL" />
 
 **Languages**
 
