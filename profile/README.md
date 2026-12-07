@@ -12,23 +12,23 @@
 
 ## 🚧 Building Right Now
 
-- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `v0.4-alpha`
+- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.4-alpha`
 
 ## 🎮 Games
 
-- **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · `C#` `.NET` `SadConsole` `v0.3-alpha`
-- **🃏 [Balatro4S](https://github.com/ThePaperTrailTeam/Balatro4S)** · Fan demake of Balatro for a jailbroken iPhone 4S, rewritten in C with OpenGL ES, using your own copy's assets · `C` `Objective-C` `OpenGL ES` `v1.0`
-- **🏰 [FortOS](https://github.com/ThePaperTrailTeam/FortOS)** · Fan demake of GANGFORT for a jailbroken iPhone 4S, offline matches against bots at 60 fps, using your own copy's assets · `C` `OpenGL ES` `v1.0`
-- **🗡️ [Alpharune](https://github.com/ThePaperTrailTeam/Alpharune)** · Fan demake of DELTARUNE for a jailbroken iPhone 4S, a GML bytecode VM in C, using your own copy's assets · `C` `OpenGL ES` `v1.0`
-- **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `v1.1`
-- **⚽ [Star Soccer Rebooted](https://github.com/ThePaperTrailTeam/StarSoccerRebooted)** · Fan remake of New Star Soccer for iOS, Android, macOS, Windows, and Linux, using your own copy's assets · `C` `SDL3` `v1.0.3`
-- **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `v1.0`
+- **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · `C#` `.NET` `SadConsole` `GPL-3.0` `v0.3-alpha`
+- **🃏 [Balatro4S](https://github.com/ThePaperTrailTeam/Balatro4S)** · Fan demake of Balatro for a jailbroken iPhone 4S, rewritten in C with OpenGL ES, using your own copy's assets · `C` `Objective-C` `OpenGL ES` `GPL-3.0` `v1.0`
+- **🏰 [FortOS](https://github.com/ThePaperTrailTeam/FortOS)** · Fan demake of GANGFORT for a jailbroken iPhone 4S, offline matches against bots at 60 fps, using your own copy's assets · `C` `OpenGL ES` `GPL-3.0` `v1.0`
+- **🗡️ [Alpharune](https://github.com/ThePaperTrailTeam/Alpharune)** · Fan demake of DELTARUNE for a jailbroken iPhone 4S, a GML bytecode VM in C, using your own copy's assets · `C` `OpenGL ES` `GPL-3.0` `v1.0`
+- **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `GPL-3.0` `v1.1`
+- **⚽ [Star Soccer Rebooted](https://github.com/ThePaperTrailTeam/StarSoccerRebooted)** · Fan remake of New Star Soccer for iOS, Android, macOS, Windows, and Linux, using your own copy's assets · `C` `SDL3` `GPL-3.0` `v1.0.3`
+- **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `GPL-3.0` `v1.0`
 
 ## ⛏️ Modpacks
 
-- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.3.2`
-- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.4`
-- **☁️ [TC's Skyfall](https://github.com/ThePaperTrailTeam/TismCraftSkyfall)** · Oneblock Fabric modpack for Minecraft 1.21.1 with one shared block, layers of floating islands above and below it, and keys that grow the block into new eras, built on Fabulously Optimized · `Fabric` `Minecraft` `v1.2`
+- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.3.2`
+- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.4`
+- **☁️ [TC's Skyfall](https://github.com/ThePaperTrailTeam/TismCraftSkyfall)** · Oneblock Fabric modpack for Minecraft 1.21.1 with one shared block, layers of floating islands above and below it, and keys that grow the block into new eras, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.2`
 
 ## 📖 Writing
 
@@ -36,11 +36,11 @@
 
 ## 🎲 Tabletop
 
-- **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `Edition 2`
+- **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `CC BY-NC-SA 4.0` `Edition 2`
 
 ## ⏸️ On Hold
 
-- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game set in the world of [Soultale](https://readsoultale.com), built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `v0.5`
+- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game set in the world of [Soultale](https://readsoultale.com), built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `GPL-3.0` `v0.5`
 
 ## 🤝 The Team
 
