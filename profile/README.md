@@ -13,7 +13,6 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.4-alpha`
-- **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0`
 
 ## 🎮 Original Games
 
@@ -30,6 +29,10 @@
 
 - **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `GPL-3.0` `v1.1`
 - **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `GPL-3.0` `v1.0`
+
+## 🧩 Mods & Tools
+
+- **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0`
 
 ## ⛏️ Modpacks
 
