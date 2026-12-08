@@ -2,11 +2,11 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=24&pause=1000&color=25C3F5&center=true&vCenter=true&width=650&lines=Indie+Games,+No+Single+Engine;Demakes+for+a+2011+iPhone;Roguelikes,+Boss+Rushes,+and+Remakes;Sagas+and+Tabletop+Worlds)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ubuntu+Mono&weight=700&size=24&pause=1000&color=25C3F5&center=true&vCenter=true&width=650&lines=Games,+Mods,+and+Everything+Around+Them;Demakes+for+a+2011+iPhone;Mods,+Modpacks,+and+Game+Tools;Clients+and+Players+for+Old+Favourites;Sagas+and+Tabletop+Worlds)](https://git.io/typing-svg)
 
 ### *"We leave a trail. Every prototype teaches us something for the next one."*
 
-**Paper Trail Development** is an indie game team that works across many engines: Unity, Godot, custom C engines, and whatever a project calls for. We make demakes for a 2011 iPhone, a Minecraft Beta client, a roguelike, a boss rush, and remakes of the games we grew up with. We also write the Soultale saga and the Dice & Destiny tabletop RPG.
+**Paper Trail Development** is an indie team for everything around games. We make our own games, mods and modpacks, demakes and remakes of the games we grew up with, clients and players that keep old favourites running, and tools that change how you play. We work across many engines: Unity, Godot, Fabric, custom C engines, and whatever a project calls for. We also write the Soultale saga and the Dice & Destiny tabletop RPG.
 
 </div>
 
@@ -14,14 +14,20 @@
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.4-alpha`
 
-## 🎮 Games
+## 🎮 Original Games
 
 - **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · `C#` `.NET` `SadConsole` `GPL-3.0` `v0.3-alpha`
+
+## 📱 Demakes & Remakes
+
 - **🃏 [Balatro4S](https://github.com/ThePaperTrailTeam/Balatro4S)** · Fan demake of Balatro for a jailbroken iPhone 4S, rewritten in C with OpenGL ES, using your own copy's assets · `C` `Objective-C` `OpenGL ES` `GPL-3.0` `v1.0`
 - **🏰 [FortOS](https://github.com/ThePaperTrailTeam/FortOS)** · Fan demake of GANGFORT for a jailbroken iPhone 4S, offline matches against bots at 60 fps, using your own copy's assets · `C` `OpenGL ES` `GPL-3.0` `v1.0`
 - **🗡️ [Alpharune](https://github.com/ThePaperTrailTeam/Alpharune)** · Fan demake of DELTARUNE for a jailbroken iPhone 4S, a GML bytecode VM in C, using your own copy's assets · `C` `OpenGL ES` `GPL-3.0` `v1.0`
-- **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `GPL-3.0` `v1.1`
 - **⚽ [Star Soccer Rebooted](https://github.com/ThePaperTrailTeam/StarSoccerRebooted)** · Fan remake of New Star Soccer for iOS, Android, macOS, Windows, and Linux, using your own copy's assets · `C` `SDL3` `GPL-3.0` `v1.0.3`
+
+## 🕹️ Clients & Players
+
+- **🌿 [Fernstone](https://github.com/ThePaperTrailTeam/fernstone)** · Native Minecraft Alpha and Beta multiplayer client for the iPhone 4S on iOS 6, newer iPhones, and the Mac · `C` `OpenGL ES` `GPL-3.0` `v1.1`
 - **🦇 [DLGE Player](https://github.com/ThePaperTrailTeam/DLGEPlayer)** · Open-source player for Diabolik Lovers Grand Edition on desktop and mobile, from your own copy of the game · `Rust` `Godot` `GPL-3.0` `v1.0`
 
 ## ⛏️ Modpacks
@@ -30,12 +36,9 @@
 - **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.4`
 - **☁️ [TC's Skyfall](https://github.com/ThePaperTrailTeam/TismCraftSkyfall)** · Oneblock Fabric modpack for Minecraft 1.21.1 with one shared block, layers of floating islands above and below it, and keys that grow the block into new eras, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.2`
 
-## 📖 Writing
+## 📚 Stories & Tabletop
 
 - **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga, the world of Soulbound
-
-## 🎲 Tabletop
-
 - **🎲 [Dice & Destiny](https://github.com/Stiven-Gjekaj/dice-and-destiny)** · Two-book tabletop RPG for fifth edition (2024): the free SRD 5.2 rules plus thousands of original classes, monsters, spells, and items · `5e` `SRD 5.2` `CC BY-NC-SA 4.0` `Edition 2`
 
 ## ⏸️ On Hold
