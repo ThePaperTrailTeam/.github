@@ -32,7 +32,7 @@
 
 ## 🧩 Mods & Tools
 
-- **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0`
+- **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0` `v1.0`
 
 ## ⛏️ Modpacks
 
