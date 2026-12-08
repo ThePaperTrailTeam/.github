@@ -6,13 +6,14 @@
 
 ### *"We leave a trail. Every prototype teaches us something for the next one."*
 
-**Paper Trail Development** is an indie team for everything around games. We make our own games, mods and modpacks, demakes and remakes of the games we grew up with, clients and players that keep old favourites running, and tools that change how you play. We work across many engines: Unity, Godot, Fabric, custom C engines, and whatever a project calls for. We also write the Soultale saga and the Dice & Destiny tabletop RPG.
+**Paper Trail Development** is an indie team for everything around games. We make our own games, mods and modpacks, demakes and remakes of the games we grew up with, clients and players that keep old favourites running, and tools that change how you play. We work across many engines: Unity, Godot, Fabric, MelonLoader, custom C engines, and whatever a project calls for. We also write the Soultale saga and the Dice & Destiny tabletop RPG.
 
 </div>
 
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.4-alpha`
+- **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0`
 
 ## 🎮 Original Games
 
