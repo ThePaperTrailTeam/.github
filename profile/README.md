@@ -33,6 +33,7 @@
 ## 🧩 Mods & Tools
 
 - **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0` `v1.0`
+- **🐻 [Fazbotage](https://github.com/ThePaperTrailTeam/Fazbotage)** · Lets your Discord server sabotage a FNaF World run in real time: viewers spend Faz-Tokens to reverse your keys, cover the screen in static, or heal the enemy · `Rust` `Discord` `GPL-3.0`
 
 ## ⛏️ Modpacks
 
