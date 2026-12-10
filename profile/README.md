@@ -17,6 +17,7 @@
 ## 🎮 Original Games
 
 - **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · `C#` `.NET` `SadConsole` `GPL-3.0` `v0.3-alpha`
+- **🗒️ [Sticky Heads](https://github.com/ThePaperTrailTeam/StickyHeads)** · A "who am I?" party game as a Discord Activity: all players in the voice channel see the name on your forehead, but you do not · `TypeScript` `Discord` `GPL-3.0`
 
 ## 📱 Demakes & Remakes
 
