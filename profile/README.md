@@ -8,6 +8,8 @@
 
 **Paper Trail Development** is an indie team for everything around games. We make our own games, mods and modpacks, demakes and remakes of the games we grew up with, clients and players that keep old favourites running, and tools that change how you play. We work across many engines: Unity, Godot, Fabric, MelonLoader, custom C engines, and whatever a project calls for. We also write the Soultale saga.
 
+[![Join our Discord](https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZzRS8KJYph)
+
 </div>
 
 ## 🚧 Building Right Now
