@@ -14,7 +14,7 @@
 
 ## 🚧 Building Right Now
 
-- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.4-alpha`
+- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.9-alpha`
 
 ## 🎮 Original Games
 
