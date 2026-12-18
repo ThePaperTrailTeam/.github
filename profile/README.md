@@ -14,7 +14,7 @@
 
 ## 🚧 Building Right Now
 
-- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.15-alpha`
+- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.16-beta`
 
 ## 🎮 Original Games
 
@@ -42,8 +42,6 @@
 ## ⛏️ Modpacks
 
 - **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.3.2`
-- **🔦 [TC's Lights Out](https://github.com/ThePaperTrailTeam/TismCraftLightsOut)** · Fabric survival horror modpack for Minecraft 1.21.1 with long nights, stalkers, a sanity meter, and a questline, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.4`
-- **☁️ [TC's Skyfall](https://github.com/ThePaperTrailTeam/TismCraftSkyfall)** · Oneblock Fabric modpack for Minecraft 1.21.1 with one shared block, layers of floating islands above and below it, and keys that grow the block into new eras, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.2`
 
 ## 📚 Stories
 
