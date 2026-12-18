@@ -15,6 +15,7 @@
 ## 🚧 Building Right Now
 
 - **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v0.16-beta`
+- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Party RPG battle game set in the world of [Soultale](https://readsoultale.com), rebooted from scratch in Godot 4 · `GDScript` `Godot` `All rights reserved`
 
 ## 🎮 Original Games
 
@@ -46,10 +47,6 @@
 ## 📚 Stories
 
 - **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga, the world of Soulbound
-
-## ⏸️ On Hold
-
-- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Boss-rush game set in the world of [Soultale](https://readsoultale.com), built on a heavily modified, battle-only CYF · `C#` `Unity` `Lua` `GPL-3.0` `v0.5`
 
 ## 🤝 The Team
 
