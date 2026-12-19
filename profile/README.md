@@ -14,7 +14,6 @@
 
 ## 🚧 Building Right Now
 
-- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v1.0`
 - **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Party RPG battle game set in the world of [Soultale](https://readsoultale.com), rebooted from scratch in Godot 4 · `GDScript` `Godot` `All rights reserved`
 
 ## 🎮 Original Games
@@ -36,6 +35,7 @@
 
 ## 🧩 Mods & Tools
 
+- **🧬 [On the Origin of Spawns](https://github.com/ThePaperTrailTeam/OnTheOriginOfSpawns)** · Fabric mod where mobs evolve from how you kill them, and you pick adaptations to counter them · `Java` `Minecraft` `GPL-3.0` `v1.0.1`
 - **🎈 [BloonBook](https://github.com/ThePaperTrailTeam/BloonBook)** · BTD6 mod that opens your player profile as a book you can edit, with an export file format and an inbox that scripts and agents can write to · `C#` `MelonLoader` `GPL-3.0` `v1.0`
 - **🐻 [Fazbotage](https://github.com/ThePaperTrailTeam/Fazbotage)** · Lets your Discord server sabotage a FNaF World run in real time: viewers spend Faz-Tokens to reverse your keys, cover the screen in static, or heal the enemy · `Rust` `Discord` `GPL-3.0` `v1.0`
 - **🎒 [pocketale](https://github.com/ThePaperTrailTeam/pocketale)** · Shrinks your own copy of Undertale to a playable build under 10 MiB for Windows, macOS, and Linux, with a GML bytecode VM and the music played as notes by a small synth · `Rust` `GameMaker` `GPL-3.0` `v1.0`
