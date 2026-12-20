@@ -12,10 +12,6 @@
 
 </div>
 
-## 🚧 Building Right Now
-
-- **⚔️ [Soulbound](https://github.com/ThePaperTrailTeam/soulbound)** · Party RPG battle game set in the world of [Soultale](https://readsoultale.com), rebooted from scratch in Godot 4 · `GDScript` `Godot` `All rights reserved`
-
 ## 🎮 Original Games
 
 - **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · `C#` `.NET` `SadConsole` `GPL-3.0` `v1.0`
@@ -46,7 +42,7 @@
 
 ## 📚 Stories
 
-- **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga, the world of Soulbound
+- **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga
 
 ## 🤝 The Team
 
