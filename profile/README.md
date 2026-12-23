@@ -65,11 +65,11 @@ Small crew, multi-engine mindset. Reach out if you want to collaborate or playte
 
 **Languages**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/languages.svg" alt="C#, C, C++, Objective-C, Java, Rust, Lua" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/languages.svg" alt="C#, C, C++, Objective-C, Java, Rust, TypeScript, Python, Lua" />
 
 **Tools & Pipeline**
 
-<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/tools.svg" alt="Blender, Git, Gradle, Trello, Xcode, Theos" />
+<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/tools.svg" alt="Blender, Git, GitHub Actions, Gradle, CMake, Vite, Trello, Xcode, Theos" />
 
 </div>
 
