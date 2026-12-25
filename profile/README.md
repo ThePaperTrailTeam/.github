@@ -14,7 +14,7 @@
 
 ## 🚧 Building Right Now
 
-- **🔌 [Watts & Weights](https://github.com/ThePaperTrailTeam/WattsAndWeights)** · Parody management sim about an AI company that starts in a garage: build PCs from real parts, train models, and try not to trip the breaker · `GDScript` `Godot` `GPL-3.0` `v0.2.3`
+- **🔌 [Watts & Weights](https://github.com/ThePaperTrailTeam/WattsAndWeights)** · Parody management sim about an AI company that starts in a garage: build PCs from real parts, train models, and try not to trip the breaker · `GDScript` `Godot` `GPL-3.0` `v0.2.4`
 
 ## 🎮 Original Games
 
