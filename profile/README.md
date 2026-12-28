@@ -19,6 +19,11 @@
 - **[Projects](https://github.com/ThePaperTrailTeam/.github/blob/main/profile/PROJECTS.md)** · Our games, demakes, mods, tools, and stories, and where to get them
 - **[Info](https://github.com/ThePaperTrailTeam/.github/blob/main/profile/INFO.md)** · The team, how we work, and the engines and tools we use
 
+## 🤝 The Team
+
+- **🧑‍💻 [Stiven Gjekaj](https://github.com/Stiven-Gjekaj)** · Developer & Founder
+- **🎨 [Shazzie "Bluthbones"](https://github.com/bluthbones)** · Creative & Brand Lead
+
 <div align="center">
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=200&section=footer)
