@@ -43,7 +43,7 @@ All 14 of our public projects and our story, grouped by what they are. The code 
 
 ## ⛏️ Modpacks
 
-- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.3.2`
+- **🏔️ [TC's Farlands](https://github.com/ThePaperTrailTeam/TismCraftFarlands)** · Fabric modpack for Minecraft 1.21.1 with terrain to the horizon, new dimensions, classes, and bosses, built on Fabulously Optimized · `Fabric` `Minecraft` `GPL-3.0` `v1.3.4`
 
 ## 📚 Stories
 
