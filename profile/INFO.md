@@ -22,7 +22,7 @@ Paper Trail Development is an indie team of two for everything around games: our
 
 **Developer & Founder**
 
-An Electronics Engineering student at the Polytechnic University of Tirana who takes things apart to see how they work. Stiven develops the games, demakes, and tools at Paper Trail and writes Soultale. Outside the studio, Stiven builds decompilers, emulators, and disk tools that run offline, still writes new software for a 2011 iPhone, and sends fixes to projects like Zed, Tauri, and Diesel.
+An Electronics Engineering student at the Polytechnic University of Tirana who takes things apart to see how they work. Stiven develops the games, demakes, and tools at Paper Trail. Outside the studio, Stiven builds decompilers, emulators, and disk tools that run offline, still writes new software for a 2011 iPhone, and sends fixes to projects like Zed, Tauri, and Diesel.
 
 ### 🎨 [Shazzie "Bluthbones"](https://github.com/bluthbones)
 
@@ -53,7 +53,6 @@ An Advertising, PR & Branding student who shapes how brands look, sound, and fee
 - **Discord** · [Join the server](https://discord.gg/ZzRS8KJYph)
 - **Questions and ideas** · [Discussions](https://github.com/orgs/ThePaperTrailTeam/discussions)
 - **Email** · [thepapertrailteam@gmail.com](mailto:thepapertrailteam@gmail.com)
-- **Our story** · [readsoultale.com](https://readsoultale.com)
 
 ## 🛠️ Work With Us
 
