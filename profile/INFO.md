@@ -1,3 +1,9 @@
+<div align="center">
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header)
+
+</div>
+
 # Info
 
 [Profile](README.md) · [Projects](PROJECTS.md) · **Info**
@@ -57,3 +63,9 @@ Small crew, multi-engine mindset. Reach out if you want to collaborate or playte
 - **[Support](../SUPPORT.md)** · Where to ask a question or report a bug
 - **[Security](../SECURITY.md)** · How to report a security problem
 - **[Code of Conduct](../CODE_OF_CONDUCT.md)** · How we treat each other
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=200&section=footer)
+
+</div>

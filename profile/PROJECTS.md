@@ -1,3 +1,9 @@
+<div align="center">
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1b27&height=200&section=header)
+
+</div>
+
 # Projects
 
 [Profile](README.md) · **Projects** · [Info](INFO.md)
@@ -42,3 +48,9 @@ All 14 of our public projects and our story, grouped by what they are. The code 
 ## 📚 Stories
 
 - **📚 [Soultale](https://readsoultale.com)** · Ongoing serialized fantasy saga built on Undertale, from the battle before the world began to a boy at a school who does not yet know what he is
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:000000&height=200&section=footer)
+
+</div>
