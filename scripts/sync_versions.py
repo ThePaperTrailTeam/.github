@@ -1,4 +1,4 @@
-"""Sync the version tags in profile/README.md with each project's latest GitHub release.
+"""Sync the version tags in profile/PROJECTS.md with each project's latest GitHub release.
 
 A project line ends with its version, such as `v1.2`. The tag is vX.Y when the
 patch is 0, and the full tag otherwise. A tag that is already shown in full,
@@ -12,7 +12,7 @@ Usage, from the repository root:
     python3 scripts/sync_versions.py
 
 Set GITHUB_TOKEN to raise the API rate limit. Only the Python standard
-library is needed. It prints each change and writes profile/README.md in place.
+library is needed. It prints each change and writes profile/PROJECTS.md in place.
 """
 import json
 import os
@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-README = Path(__file__).resolve().parent.parent / "profile" / "README.md"
+PROJECTS = Path(__file__).resolve().parent.parent / "profile" / "PROJECTS.md"
 OWNERS = ("ThePaperTrailTeam", "Stiven-Gjekaj")
 
 LINE = re.compile(r"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/"
@@ -83,7 +83,7 @@ def shown(release, current):
 
 
 def main():
-    lines = README.read_text(encoding="utf-8").split("\n")
+    lines = PROJECTS.read_text(encoding="utf-8").split("\n")
     changed = False
     for i, line in enumerate(lines):
         m = LINE.match(line)
@@ -110,7 +110,7 @@ def main():
         print(f"{m['name']}: {current or 'no tag'} -> {new}")
         changed = True
     if changed:
-        README.write_text("\n".join(lines), encoding="utf-8")
+        PROJECTS.write_text("\n".join(lines), encoding="utf-8")
     else:
         print("All versions are up to date.")
 

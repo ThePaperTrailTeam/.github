@@ -1,7 +1,6 @@
 name: Sync versions
 
-# Once a day, set each project's version in profile/README.md to its latest release.
-# The PaperTrailDev profile copies this README one hour later.
+# Once a day, set each project's version in profile/PROJECTS.md to its latest release.
 on:
   schedule:
     - cron: "37 6 * * *"
