@@ -5,6 +5,8 @@ patch is 0, and the full tag otherwise. A tag that is already shown in full,
 such as `v1.1.0`, stays in full. A pre-release keeps its label, such as
 `v0.4-alpha`, and is used only while the project has no full release.
 A book released by edition, such as `edition-2`, is shown as `Edition 2`.
+The name of a project links to its repository. When the name links to a store
+page, the line has a `[source code]` link to the repository instead.
 Projects with no release, and projects of other owners, are left alone.
 
 Usage, from the repository root:
@@ -25,8 +27,11 @@ from pathlib import Path
 PROJECTS = Path(__file__).resolve().parent.parent / "profile" / "PROJECTS.md"
 OWNERS = ("ThePaperTrailTeam", "Stiven-Gjekaj")
 
-LINE = re.compile(r"^- \*\*.*?\[(?P<name>[^\]]+)\]\(https://github\.com/"
-                  rf"(?P<repo>(?:{'|'.join(OWNERS)})/[^)/]+)\)\*\*.*$")
+REPO = rf"https://github\.com/(?P<repo>(?:{'|'.join(OWNERS)})/[^)/]+)"
+LINES = (
+    re.compile(rf"^- \*\*.*?\[(?P<name>[^\]]+)\]\({REPO}\)\*\*.*$"),
+    re.compile(rf"^- \*\*.*?\[(?P<name>[^\]]+)\]\([^)]+\)\*\* .*\[source code\]\({REPO}\).*$"),
+)
 TAG = re.compile(r" `(v\d+(?:\.\d+)*(?:-[0-9A-Za-z.]+)?)`$")
 VERSION = re.compile(r"^v?(\d+(?:\.\d+)*)(-[0-9A-Za-z.]+)?$")
 EDITION_RELEASE = re.compile(r"^edition-(\d+)$")
@@ -86,7 +91,7 @@ def main():
     lines = PROJECTS.read_text(encoding="utf-8").split("\n")
     changed = False
     for i, line in enumerate(lines):
-        m = LINE.match(line)
+        m = next(filter(None, (pattern.match(line) for pattern in LINES)), None)
         if not m:
             continue
         release = latest(m["repo"])
