@@ -13,7 +13,7 @@ Paper Trail Development is an indie team of two for everything around games: our
 ## 📜 About Us
 
 - **What we make** · Our own games, mods and modpacks, demakes and remakes of the games we grew up with, and clients and players that keep old favourites running
-- **How we make it** · In the open, with open source code, and with the engine that fits the project, from Unity and Godot to our own engines in C
+- **How we make it** · In the open, with open source code for almost every project, and with the engine that fits the project, from Unity and Godot to our own engines in C
 - **What we believe** · Every prototype teaches us something for the next one, so we leave a trail
 
 ## 🤝 The Team
