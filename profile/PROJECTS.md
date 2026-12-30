@@ -8,7 +8,7 @@
 
 [Profile](README.md) · **Projects** · [Info](INFO.md)
 
-All 14 of our public projects and our story, grouped by what they are. The code of every project is open source under GPL-3.0. The demakes, remakes, and players contain no game files: they read the assets from your own copy.
+All 15 of our public projects and our story, grouped by what they are. The code of every project is open source under GPL-3.0, except Every Last Pawn, which is a paid game with closed source. The demakes, remakes, and players contain no game files: they read the assets from your own copy.
 
 **Getting our projects**
 
@@ -18,6 +18,7 @@ All 14 of our public projects and our story, grouped by what they are. The code 
 
 ## 🎮 Original Games
 
+- **♟️ [Every Last Pawn](https://thepapertrailteam.itch.io/every-last-pawn)** · First-person incremental game for 1 to 4 players: capture all 18,446,744,073,709,551,615 pawns of a mountain that is 27 km high, with a [free demo](https://thepapertrailteam.itch.io/every-last-pawn-demo) · <img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/rust.svg" height="20" align="absmiddle" alt="Rust" title="Rust"/>&nbsp;<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/godot.svg" height="20" align="absmiddle" alt="Godot" title="Godot"/> `v1.0`
 - **🔌 [Watts & Weights](https://thepapertrailteam.itch.io/watts-and-weights)** · Parody management sim about an AI company that starts in a garage: build PCs from real parts, train models, and try not to trip the breaker, with the [source code](https://github.com/ThePaperTrailTeam/WattsAndWeights) on GitHub · <img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/godot.svg" height="20" align="absmiddle" alt="Godot" title="Godot"/> `v1.0`
 - **🕹️ [RogueBit](https://github.com/ThePaperTrailTeam/RogueBit)** · Seeded, turn-based ASCII roguelike with shadowcasting FOV and A* pathfinding · <img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/cs.svg" height="20" align="absmiddle" alt="C#" title="C#"/>&nbsp;<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/dotnet.svg" height="20" align="absmiddle" alt=".NET" title=".NET"/>&nbsp;<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/sadconsole.svg" height="20" align="absmiddle" alt="SadConsole" title="SadConsole"/> `v1.0`
 - **🗒️ [Sticky Heads](https://github.com/ThePaperTrailTeam/StickyHeads)** · A "who am I?" party game as a Discord Activity: all players in the voice channel see the name on your forehead, but you do not · <img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/ts.svg" height="20" align="absmiddle" alt="TypeScript" title="TypeScript"/>&nbsp;<img src="https://raw.githubusercontent.com/Stiven-Gjekaj/Stiven-Gjekaj/main/assets/papertrail/discord.svg" height="20" align="absmiddle" alt="Discord" title="Discord"/> `v1.0`
